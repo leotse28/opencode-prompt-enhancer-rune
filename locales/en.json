@@ -1,0 +1,21 @@
+{
+  "enhance.title": "Enhance prompt",
+  "enhance.description": "Rewrite the draft as a precise, self-contained instruction an AI coding agent can execute.",
+  "enhance.pill": "Enhance",
+  "enhance.pill.busy": "Enhancing…",
+  "enhance.empty": "Nothing to enhance yet — write a draft first.",
+  "enhance.model-unavailable": "Could not determine the model for the current prompt.",
+  "enhance.empty-result": "The model returned no usable text.",
+  "enhance.failed": "Prompt enhancement failed.",
+  "enhance.held": "Enhanced — it will be delivered when you return to the original session.",
+  "enhance.delivered": "Enhanced prompt delivered.",
+  "enhance.delivered.description": "The draft you enhanced before switching has been restored here.",
+  "enhance.switched": "You switched sessions while enhancing — the result was discarded to protect the other draft.",
+  "enhance.done": "Prompt enhanced.",
+  "enhance.undo.title": "Undo enhance",
+  "enhance.undo.description": "Restore the draft from before the last enhancement.",
+  "enhance.undo.pill": "Undo",
+  "enhance.undo.done": "Draft restored.",
+  "enhance.undo.empty": "Nothing to undo — no enhancement in this session yet.",
+  "enhance.undo.wrong-session": "This undo belongs to another session — switch back to it first."
+}
