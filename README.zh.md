@@ -10,6 +10,25 @@ OpenCode **Rune**（原生 Rust 桌面客户端）插件：用**当前模型**�
 （v0.3.1）。它使用插件契约 1.14 新增的输入框读写 API
 （`Composer:Text` / `Composer:SetText`），目标契约为 **1.15**。
 
+## 截图
+
+**1. 启用插件** —— Rune 首次发现插件（或插件文件变化后）会请求信任，点击 **Enable**：
+
+![启用插件](docs/images/trust-dialog.png)
+
+**2. 写草稿** —— 在会话输入框里输入粗糙草稿，上方的 **增强** 和 **撤销** pill：
+
+![草稿与 pill](docs/images/composer-pills.png)
+
+**3. 增强** —— 点击 **增强**（或执行 `/enhance`），草稿被原地改写为四段结构，
+成功 toast 带 **撤销** 按钮：
+
+![增强结果](docs/images/enhanced.png)
+
+**4. 撤销** —— 点击 **撤销**（或 toast 按钮，或 `/enhance-undo`）恢复原草稿：
+
+![撤销](docs/images/undo.png)
+
 ## 功能
 
 - **增强**：`/enhance` 命令或输入框上方的 **Enhance / 增强** pill。
