@@ -1,4 +1,4 @@
-# opencode-desktop-prompt-enhancer — Rune
+﻿# opencode-desktop-prompt-enhancer — Rune
 
 [English](README.md) | **简体中文**
 
@@ -44,7 +44,7 @@ OpenCode **Rune**（原生 Rust 桌面客户端）插件：用**当前模型**�
 ```text
 %APPDATA%\rune-opencode\plugins\prompt-enhancer\
   plugin.toml
-  init.luau
+  init.js
   locales\en.json
   locales\zh.json
 ```
@@ -73,7 +73,7 @@ opencode-desktop --plugin-dir "C:\path\to\opencode-desktop-prompt-enhancer - run
 
 ## 工作原理
 
-插件由一个 Luau 窗口半区（`init.luau`）和两个语言目录组成。执行 `/enhance` 时：
+插件由一个 Luau 窗口半区（`init.js`）和两个语言目录组成。执行 `/enhance` 时：
 
 1. `Composer:Text()` 读取草稿；为空则提示。
 2. `Composer:Model()` 获取当前模型（id、provider、variant）。

@@ -1,4 +1,4 @@
-# opencode-desktop-prompt-enhancer — Rune
+﻿# opencode-desktop-prompt-enhancer — Rune
 
 **English** | [简体中文](README.zh.md)
 
@@ -8,7 +8,7 @@ model**.
 
 This is a full port of the Electron desktop plugin
 [opencode-desktop-prompt-enhancer](https://github.com/leotse28/opencode-desktop-prompt-enhancer)
-(v0.3.1) to Rune's Luau plugin system. It uses the composer draft APIs added in
+(v0.3.1) to Rune's desktop plugin system (JavaScript). It uses the composer draft APIs added in
 plugin contract 1.14 (`Composer:Text` / `Composer:SetText`) and targets contract
 **1.15**.
 
@@ -54,7 +54,7 @@ Copy this folder to Rune's user plugin directory:
 ```text
 %APPDATA%\rune-opencode\plugins\prompt-enhancer\
   plugin.toml
-  init.luau
+  init.js
   locales\en.json
   locales\zh.json
 ```
@@ -84,7 +84,7 @@ Add `--plugin-hot` to reload on save.
 
 ## How it works
 
-The plugin is a single Luau window half (`init.luau`) plus two message catalogs.
+The plugin is a single Luau window half (`init.js`) plus two message catalogs.
 On `/enhance`:
 
 1. `Composer:Text()` reads the draft; empty → guidance toast.

@@ -4,6 +4,7 @@ name = "Prompt Enhancer"
 version = "1.0.0"
 contract = "1.15"
 description = "Rewrite the composer draft into a precise, self-contained instruction with the current model - /enhance, Undo, bilingual"
+entry = "init.js"
 authors = ["leotse28"]
 homepage = "https://github.com/leotse28/opencode-desktop-prompt-enhancer"
 license = "MIT"
