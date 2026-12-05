@@ -1,6 +1,6 @@
 # opencode-desktop-prompt-enhancer — Rune
 
-**English** | [简体中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md)
+**English** | [简体中文](README.zh.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md)
 
 OpenCode **Rune** (the native Rust desktop client) plugin: turn a rough draft in
 the session composer into a clearer, more actionable prompt using the **current

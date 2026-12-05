@@ -1,6 +1,6 @@
 # opencode-desktop-prompt-enhancer — Rune
 
-[English](README.md) | **简体中文** | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md)
+[English](README.md) | **简体中文** | [日本語](README.ja.md) | [한국어](README.ko.md) | [Español](README.es.md) | [Français](README.fr.md)
 
 OpenCode **Rune**（原生 Rust 桌面客户端）插件：把会话输入框里的粗糙草稿，用**当前模型**改写成更清晰、更可执行的提示词。
 
