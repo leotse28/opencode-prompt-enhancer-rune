@@ -1,9 +1,9 @@
 #:schema https://raw.githubusercontent.com/anomalyco/opencode-rune/dev/plugins/plugin.schema.json
 id = "prompt-enhancer"
 name = "Prompt Enhancer"
-version = "1.0.0"
+version = "1.1.0"
 contract = "1.15"
-description = "Rewrite the composer draft into a precise, self-contained instruction with the current model - /enhance, Undo, bilingual"
+description = "Rewrite the composer draft into a precise, self-contained instruction with the current model - /enhance, /enhance2 (guided), Undo, bilingual"
 entry = "init.js"
 authors = ["leotse28"]
 homepage = "https://github.com/leotse28/opencode-desktop-prompt-enhancer"
