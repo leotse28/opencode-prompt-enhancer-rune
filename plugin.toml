@@ -8,6 +8,7 @@ entry = "init.js"
 authors = ["leotse28"]
 homepage = "https://github.com/leotse28/opencode-desktop-prompt-enhancer"
 license = "MIT"
+capabilities = ["server-write"]
 
 [[stores]]
 name = "language"
